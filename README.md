@@ -97,7 +97,7 @@ src/
 
 **Skylar - The House of Advertising**
 - Email: contact@skylar.aero
-- Phone: +91 9876 543 210
+- Phone: +91 80191 99995
 - Address: Hyderabad, Telangana 500081
 
 ## License
