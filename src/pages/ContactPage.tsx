@@ -70,6 +70,22 @@ const ContactPage = () => {
       hours: "24/7 Operations",
       isMain: false
     },
+    {
+      city: "Bengaluru",
+      address: "Plot 235, Binnamangala, 2nd Floor, 13th Cross Road,\n2nd Stage, Indira Nagar, Bengaluru - 560038",
+      phone: "+91 80191 99995",
+      email: "reach@theskylar.in",
+      hours: "Mon-Sat: 9:00 AM - 7:00 PM",
+      isMain: false
+    },
+    {
+      city: "Mumbai",
+      address: "Times Square Building, Tower C, Andheri - Kurla Road,\nChimatpada, Marol, Andheri East, Mumbai,\nMaharashtra 400059",
+      phone: "+91 80191 99995",
+      email: "reach@theskylar.in",
+      hours: "Mon-Sat: 9:00 AM - 7:00 PM",
+      isMain: false
+    },
   ];
 
   const faqs = [
