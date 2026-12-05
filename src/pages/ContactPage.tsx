@@ -55,7 +55,8 @@ const ContactPage = () => {
 
   const offices = [
     {
-      city: "Hyderabad (Head Office)",
+      city: "Hyderabad",
+      label: "Head Office",
       address: "#308, 3rd floor, 502B, Capital Pk Rd, VIP Hills,\nMadhapur, HITEC City, Hyderabad, Telangana 500081,\nHyderabad, Telangana, India - 500081",
       phone: "+91 80191 99995",
       email: "reach@theskylar.in",
@@ -68,6 +69,7 @@ const ContactPage = () => {
       phone: "+91 80191 99995",
       email: "airport@theskylar.in",
       hours: "24/7 Operations",
+      label: null,
       isMain: false
     },
     {
@@ -76,6 +78,7 @@ const ContactPage = () => {
       phone: "+91 80191 99995",
       email: "reach@theskylar.in",
       hours: "Mon-Sat: 9:00 AM - 7:00 PM",
+      label: null,
       isMain: false
     },
     {
@@ -84,6 +87,7 @@ const ContactPage = () => {
       phone: "+91 80191 99995",
       email: "reach@theskylar.in",
       hours: "Mon-Sat: 9:00 AM - 7:00 PM",
+      label: "Corporate Office",
       isMain: false
     },
   ];
@@ -223,9 +227,9 @@ const ContactPage = () => {
                 transition={{ duration: 0.6 }}
               >
                 <Card className={`p-8 hover:shadow-lg transition-all h-full ${office.isMain ? 'border-primary border-2' : ''}`}>
-                  {office.isMain && (
+                  {office.label && (
                     <span className="bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                      Main Office
+                      {office.label}
                     </span>
                   )}
                   <h3 className="text-2xl font-bold mb-6">{office.city}</h3>

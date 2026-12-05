@@ -14,6 +14,8 @@
   
   <!-- Main text "skylar" -->
   <text x="50" y="100" class="skylar-text">skylar</text>
+  <!-- Trademark symbol sits between the wordmark and the play button -->
+  <text x="286" y="52" class="skylar-text" style="font-size: 30px;">™</text>
   
   <!-- Play button triangle -->
   <g transform="translate(340, 55)">

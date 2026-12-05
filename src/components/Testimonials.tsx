@@ -81,7 +81,7 @@ export const Testimonials = () => {
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-black text-foreground mb-4">
             BRANDS THAT
             <br />
-            <span className="text-gradient-sky">TRUST SKYLAR</span>
+            <span className="text-gradient-sky">TRUST SKYLAR™</span>
           </h2>
           <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto">
             Real results from real businesses across Hyderabad and India

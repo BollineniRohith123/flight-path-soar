@@ -65,7 +65,7 @@ export const Navbar = () => {
             >
               <img 
                 src="/skylar-logo.svg" 
-                alt="Skylar" 
+                alt="Skylar™"
                 className="h-10 w-auto"
                 style={{ filter: isScrolled ? 'none' : 'brightness(0) invert(1)' }}
               />

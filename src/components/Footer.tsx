@@ -21,7 +21,7 @@ export const Footer = () => {
               <div className="w-12 h-12 bg-gradient-to-br from-primary to-primary-light rounded-full flex items-center justify-center shadow-lg">
                 <Plane className="w-6 h-6 text-white" />
               </div>
-              <span className="text-3xl font-display font-black text-white">SKYLAR</span>
+              <span className="text-3xl font-display font-black text-white">SKYLAR<sup className="text-base align-super">™</sup></span>
             </motion.div>
             <p className="text-white/70 max-w-md mb-6">
               The House of Advertising - Your complete marketing partner for aircraft branding, outdoor media, 
@@ -93,7 +93,7 @@ export const Footer = () => {
         </div>
 
         <div className="pt-8 border-t border-white/10 text-center text-white/50 text-sm">
-          <p>© {currentYear} Skylar - The House of Advertising. All rights reserved. Complete marketing solutions across all channels.</p>
+          <p>© {currentYear} Skylar™ - The House of Advertising. All rights reserved. Complete marketing solutions across all channels.</p>
         </div>
       </div>
     </footer>
